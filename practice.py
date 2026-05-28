@@ -30,3 +30,40 @@
 # print(car2.brake(10))
 # print(car2.brake(90))
 #
+
+#2
+
+# class Person:
+#     def __init__(self, name: str, age: int) -> None:
+#         self.__name = name
+#         self.__age = age
+#
+#     @property
+#     def name(self) -> str:
+#         return self.__name
+#
+#     @property
+#     def age(self) -> int:
+#         return self.__age
+#
+#     @age.setter
+#     def age(self, age: int) -> None:
+#         if age < 0 or age > 150:
+#             print("Неккоректный возраст")
+#             return
+#         self.__age = age
+#
+# man = Person("Bob", 18)
+# print(man.name)
+# print(man.age)
+#
+# man.age = 20
+# print(man.age)
+# man.age = 180
+# print(man.age)
+
+
+
+
+
+
