@@ -62,8 +62,28 @@
 # man.age = 180
 # print(man.age)
 
-
-
-
-
-
+#3
+# class Animal:
+#     def __init__(self, name, sound):
+#         self.name = name
+#         self.sound = sound
+#
+#     def speak(self):
+#         return f"{self.name} говорит {self.sound}"
+#
+# class Dog(Animal):
+#     def __init__(self, name):
+#         super().__init__(name, "Bark")
+#
+# class Cat(Animal):
+#     def __init__(self, name):
+#         super().__init__(name, "Mew")
+#
+# dog1 = Dog('Dashhund')
+# cat1 = Cat('British')
+#
+# print(dog1.name)
+# print(cat1.name)
+#
+# print(dog1.speak())
+# print(cat1.speak())
