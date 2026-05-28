@@ -87,3 +87,47 @@
 #
 # print(dog1.speak())
 # print(cat1.speak())
+
+#4
+class Employee:
+    def __init__(self, name: str, salary: float) -> None:
+        self.__name = name
+        self.__salary = salary
+
+    @property
+    def name(self) -> str:
+        return self.__name
+
+    @property
+    def salary(self) -> float:
+        return self.__salary
+
+    @salary.setter
+    def salary(self, salary: float) -> None:
+        if salary <= 0:
+            print("Salary cannot be less than 0")
+            return
+        self.__salary = salary
+
+class Manager(Employee):
+    def __init__(self, name: str, salary: float, department: str | int) -> None:
+        self.__department = department
+        super().__init__(name, salary)
+
+    @property
+    def department(self) -> str | int:
+        return self.__department
+
+    def show_info(self) -> str:
+        return f"Name - {self.name} | Department - {self.department} | Salary - {self.salary} "
+
+w1 = Employee("Bob", 5000)
+w2 = Manager("Tom", 234.3, "IT")
+
+print(w1)
+print(w2.show_info())
+
+w1.salary = 200
+print(w1.salary)
+print(w2.department)
+
